@@ -1,1 +1,1 @@
-# sub-converter - Cloudflare Worker
+# sub-converter - subscription converter Worker
