@@ -1,1 +1,1 @@
-# sub-converter - subscription converter Worker
+# sub-converter
